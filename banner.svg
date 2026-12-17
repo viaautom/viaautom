@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rafael Dantas — Geoprocessamento, WebGIS, SaaS e IA · Ibexdev">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1220"/>
+<stop offset="1" stop-color="#111c2e"/>
+</linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ff8a1f" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#ff8a1f" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#1f2d44" stroke-width="1"/>
+</pattern>
+<clipPath id="clip"><rect width="1200" height="320" rx="16"/></clipPath>
+<style>
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.c{fill:none;stroke:#2b6cb0;stroke-opacity:.45;stroke-width:1.4}
+.c2{fill:none;stroke:#38b2ac;stroke-opacity:.35;stroke-width:1.2}
+.role{opacity:0}
+.r1{animation:cyc 12s infinite 0s}
+.r2{animation:cyc 12s infinite 3s}
+.r3{animation:cyc 12s infinite 6s}
+.r4{animation:cyc 12s infinite 9s}
+@keyframes cyc{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}26%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+.fade{animation:fin 1.2s ease-out both}
+.fade2{animation:fin 1.2s ease-out .4s both}
+@keyframes fin{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+</style>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#grid)"/>
+<g transform="translate(760 160)">
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
+<path class="c" d="M-40-30C10-70 80-40 70 10S0 80-50 50-90 10-40-30Z"/>
+<path class="c" d="M-80-60C0-120 140-80 130 10S20 140-90 100-160 0-80-60Z"/>
+<path class="c2" d="M-120-95C-10-170 200-120 190 15S30 200-130 150-230 -10-120-95Z"/>
+<path class="c" d="M-165-130C-20-225 265-160 250 20S40 265-175 200-300-20-165-130Z"/>
+<path class="c2" d="M-210-165C-30-280 330-200 315 25S50 330-220 250-370-30-210-165Z"/>
+<path class="c" d="M-255-200C-40-335 395-240 380 30S60 395-265 300-440-40-255-200Z"/>
+</g>
+</g>
+<g fill="#ff8a1f">
+<circle cx="700" cy="120" r="5"/>
+<circle cx="700" cy="120" r="5" fill="none" stroke="#ff8a1f" stroke-width="2">
+<animate attributeName="r" values="5;22" dur="2.4s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="2.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="880" cy="210" r="5"/>
+<circle cx="880" cy="210" r="5" fill="none" stroke="#ff8a1f" stroke-width="2">
+<animate attributeName="r" values="5;22" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="1010" cy="95" r="5"/>
+<circle cx="1010" cy="95" r="5" fill="none" stroke="#ff8a1f" stroke-width="2">
+<animate attributeName="r" values="5;22" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+</circle>
+</g>
+<polyline points="700,120 880,210 1010,95" fill="none" stroke="#ff8a1f" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 6">
+<animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.5s" repeatCount="indefinite"/>
+</polyline>
+<rect x="-200" y="0" width="160" height="320" fill="url(#scan)">
+<animate attributeName="x" values="-200;1240" dur="6s" repeatCount="indefinite"/>
+</rect>
+<rect width="640" height="320" fill="#0b1220" opacity=".55"/>
+<g class="t">
+<text x="60" y="78" fill="#ff8a1f" font-size="15" font-weight="700" letter-spacing="4" class="fade">IBEXDEV · BRASÍLIA</text>
+<text x="58" y="140" fill="#f5f7fa" font-size="52" font-weight="800" class="fade">Rafael Dantas</text>
+<text x="60" y="178" fill="#a8b3c4" font-size="19" class="fade2">Geógrafo e desenvolvedor · 12+ anos</text>
+<g font-size="22" font-weight="600" fill="#f5f7fa">
+<rect x="60" y="208" width="4" height="30" fill="#ff8a1f"/>
+<text x="78" y="231" class="role r1">Geoprocessamento e sensoriamento remoto</text>
+<text x="78" y="231" class="role r2">Plataformas WebGIS e geoportais</text>
+<text x="78" y="231" class="role r3">SaaS com React, Next.js e Supabase/PostGIS</text>
+<text x="78" y="231" class="role r4">IA aplicada · plugins QGIS com Claude</text>
+</g>
+<text x="60" y="285" fill="#6b7a90" font-size="14" letter-spacing="1">ibexdev.com.br</text>
+</g>
+</g>
+</svg>
