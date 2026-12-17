@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="215" viewBox="0 0 495 215" role="img" aria-label="Linguagens mais usadas por Rafael Dantas">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111c2e"/></linearGradient>
+<linearGradient id="brilho" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a1f" stop-opacity="0"/><stop offset=".5" stop-color="#ff8a1f" stop-opacity=".9"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></linearGradient>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.tit{fill:#e6edf6;font-size:17px;font-weight:700}
+.sub{fill:#8ea0b8;font-size:12px}
+.entra{opacity:0;animation:entra .7s ease-out forwards}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.borda{animation:corre 4s linear infinite}
+@keyframes corre{from{transform:translateX(-495px)}to{transform:translateX(495px)}}
+.cresce{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:cresce .8s cubic-bezier(.2,.8,.2,1) forwards}@keyframes cresce{to{transform:scaleX(1)}}
+</style>
+</defs>
+<rect width="495" height="215" rx="14" fill="url(#bg)" stroke="#1f2d44"/>
+<g clip-path="inset(0 round 14px)"><rect class="borda" y="0" width="495" height="2" fill="url(#brilho)"/></g>
+<text x="25" y="40" class="tit entra">Linguagens mais usadas</text><text x="25" y="58" class="sub entra" style="animation-delay:.1s">Por volume de código nos meus repositórios</text><clipPath id="pill"><rect x="25" y="82" width="445" height="10" rx="5"/></clipPath><rect x="25" y="82" width="445" height="10" rx="5" fill="#1f2d44"/><g clip-path="url(#pill)"><rect x="25.0" y="82" width="341.4" height="10" fill="#3178c6" class="cresce" style="animation-delay:0.20s"/><rect x="366.4" y="82" width="84.7" height="10" fill="#3572A5" class="cresce" style="animation-delay:0.32s"/><rect x="451.1" y="82" width="13.9" height="10" fill="#336790" class="cresce" style="animation-delay:0.44s"/><rect x="465.0" y="82" width="2.6" height="10" fill="#f1e05a" class="cresce" style="animation-delay:0.56s"/><rect x="467.6" y="82" width="2.0" height="10" fill="#663399" class="cresce" style="animation-delay:0.68s"/><rect x="469.6" y="82" width="2.0" height="10" fill="#384d54" class="cresce" style="animation-delay:0.80s"/></g><g class="entra" style="animation-delay:0.50s"><circle cx="30" cy="128" r="5" fill="#3178c6"/><text x="43" y="132" fill="#e6edf6" font-size="13">TypeScript</text><text x="230" y="132" text-anchor="end" class="sub">76.7%</text></g><g class="entra" style="animation-delay:0.60s"><circle cx="265" cy="128" r="5" fill="#3572A5"/><text x="278" y="132" fill="#e6edf6" font-size="13">Python</text><text x="465" y="132" text-anchor="end" class="sub">19.0%</text></g><g class="entra" style="animation-delay:0.70s"><circle cx="30" cy="156" r="5" fill="#336790"/><text x="43" y="160" fill="#e6edf6" font-size="13">PLpgSQL</text><text x="230" y="160" text-anchor="end" class="sub">3.1%</text></g><g class="entra" style="animation-delay:0.80s"><circle cx="265" cy="156" r="5" fill="#f1e05a"/><text x="278" y="160" fill="#e6edf6" font-size="13">JavaScript</text><text x="465" y="160" text-anchor="end" class="sub">0.6%</text></g><g class="entra" style="animation-delay:0.90s"><circle cx="30" cy="184" r="5" fill="#663399"/><text x="43" y="188" fill="#e6edf6" font-size="13">CSS</text><text x="230" y="188" text-anchor="end" class="sub">0.4%</text></g><g class="entra" style="animation-delay:1.00s"><circle cx="265" cy="184" r="5" fill="#384d54"/><text x="278" y="188" fill="#e6edf6" font-size="13">Dockerfile</text><text x="465" y="188" text-anchor="end" class="sub">0.2%</text></g>
+</svg>
