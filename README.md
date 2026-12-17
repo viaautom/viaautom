@@ -6,6 +6,14 @@
   🇺🇸 <a href="#english"><b>English</b></a> &nbsp;·&nbsp; 🇧🇷 <a href="#português"><b>Português</b></a>
 </p>
 
+<p align="center">
+  <img src="./assets/contribuicoes.svg" alt="Contribuições em 3D · 3D contributions" width="100%">
+</p>
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub em números · GitHub stats" width="49%">
+  <img src="./assets/linguagens.svg" alt="Linguagens mais usadas · Top languages" width="49%">
+</p>
+
 ## English
 
 ### Hi, I'm Rafael Dantas 👋
