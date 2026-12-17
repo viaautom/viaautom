@@ -22,6 +22,7 @@ Geographer and software developer with 12+ years of experience, based in Brasíl
 **Featured projects**
 | Project | What it is |
 |---|---|
+| [SIMAS](https://github.com/viaautom/simas) · [ibexdev.com.br/simas](https://ibexdev.com.br/simas) | Territorial intelligence system: maps, dashboards, indicators and ArcGIS (Esri) integration |
 | [AI Assistant for QGIS](https://github.com/viaautom/assistente_ia_qgis) | GPL plugin that writes and runs PyQGIS code from plain-language requests |
 | [Nota MGB](https://github.com/viaautom/nota-mgb) | QGIS plugin that scores geospatial metadata against Brazil's MGB/INDE profile |
 | [Caroá Smart Cities](https://github.com/viaautom/caroacidades) | WebGIS platform for municipal management |
@@ -47,6 +48,7 @@ Geógrafo e desenvolvedor há mais de 12 anos, em Brasília. Construo sistemas d
 **Projetos em destaque**
 | Projeto | O que é |
 |---|---|
+| [SIMAS](https://github.com/viaautom/simas) · [ibexdev.com.br/simas](https://ibexdev.com.br/simas) | Sistema de Inteligência Territorial: mapas, painel, indicadores e integração com ArcGIS (Esri) |
 | [Assistente IA para QGIS](https://github.com/viaautom/assistente_ia_qgis) | Plugin GPL que gera e roda código PyQGIS a partir de pedidos em português |
 | [Nota MGB](https://github.com/viaautom/nota-mgb) | Plugin QGIS que avalia metadados geoespaciais (perfil MGB/INDE) |
 | [Caroá Cidades Inteligentes](https://github.com/viaautom/caroacidades) | Plataforma SIG para gestão municipal |
