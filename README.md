@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ibexdev.com.br"><img src="./banner.svg" alt="Rafael Dantas — GIS, WebGIS, SaaS & AI · Ibexdev" width="100%"></a>
+  <a href="https://ibexdev.com.br"><img src="./assets/header.svg" alt="Rafael Dantas · Ibex Tecnologia — Ideias viram código. Código vira resultado." width="100%"></a>
 </p>
 
 <p align="center">
